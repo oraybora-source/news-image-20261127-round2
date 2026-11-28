@@ -22,9 +22,9 @@ python3 main.py
 ```
 
 `main.py` only copies the finished `entry.png` to the grader's output
-folder (`MAKEFUN_OUTPUT_DIR`, or `/output` if unset).
-`build-final-ni27.py` is the deterministic program that draws the image
-from code.
+folder (`MAKEFUN_OUTPUT_DIR`, or `/output` if unset). The image was
+drawn from code by a deterministic program; the full build script is
+recorded in the submission dossier, not in this repo.
 
 ## Lisensi
 
